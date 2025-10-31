@@ -1,0 +1,55 @@
+:root {
+  --primary-color: #6f4e37;
+  --secondary-color: #8b4513;
+  --accent-color: #d2691e;
+  --light-bg: #fdf5e6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--light-bg);
+}
+
+/* Custom Bootstrap overrides */
+.bg-primary {
+  background-color: var(--primary-color) !important;
+}
+
+.text-primary {
+  color: var(--primary-color) !important;
+}
+
+.btn-warning {
+  background-color: var(--accent-color) !important;
+  border-color: var(--accent-color) !important;
+}
+
+.btn-warning:hover {
+  background-color: var(--secondary-color) !important;
+  border-color: var(--secondary-color) !important;
+}
+
+/* Hero Sections */
+.hero,
+.about-hero,
+.contact-hero,
+.order-hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("./images/beans.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* Responsive adjustments for hero sections */
+@media (max-width: 768px) {
+  .hero,
+  .about-hero,
+  .contact-hero,
+  .order-hero {
+    background-attachment: scroll;
+  }
+}

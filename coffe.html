@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Основные мета-теги для корректного отображения -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Подключаем Bootstrap 5 для стилизации и компонентов -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Наши кастомные стили (минимальные, только для hero секций) -->
+    <link rel="stylesheet" href="styles.css" />
+    <title>Order Coffee - Coffee Haven</title>
+  </head>
+  <body>
+    <!-- Bootstrap навигационная панель с адаптивным меню -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+      <div class="container">
+        <!-- Логотип/название сайта -->
+        <a class="navbar-brand fw-bold" href="index.html">Coffee Haven</a>
+        
+        <!-- Кнопка-гамбургер для мобильных устройств (скрыта на больших экранах) -->
+        <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <!-- Сворачиваемое меню навигации -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="./coffe.html">Our Coffee</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Hero секция страницы заказа кофе -->
+      <section class="order-hero text-center text-white py-5 mb-5">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-8">
+              <!-- Основной заголовок с Bootstrap typography классами -->
+              <h1 class="display-3 fw-bold mb-4">Order Your Perfect Coffee</h1>
+              <!-- Подзаголовок с Bootstrap lead классом -->
+              <p class="lead fs-4">Fresh roasted beans delivered to your door</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Основной контент страницы заказа -->
+      <section class="py-5">
+        <div class="container">
+          <div class="row g-4">
+            <!-- Основная секция с продуктами -->
+            <div class="col-lg-9">
+              <!-- Bootstrap табы для категорий продуктов -->
+              <ul class="nav nav-tabs mb-4" id="orderTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link active" id="beans-tab" data-bs-toggle="tab" data-bs-target="#beans" type="button" role="tab" aria-controls="beans" aria-selected="true">Coffee Beans</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="drinks-tab" data-bs-toggle="tab" data-bs-target="#drinks" type="button" role="tab" aria-controls="drinks" aria-selected="false">Hot Drinks</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="cold-tab" data-bs-toggle="tab" data-bs-target="#cold" type="button" role="tab" aria-controls="cold" aria-selected="false">Cold Drinks</button>
+                </li>
+              </ul>
+              
+              <!-- Контент табов с продуктами -->
+              <div class="tab-content" id="orderTabsContent">
+                <!-- Таб кофейных зерен -->
+                <div class="tab-pane fade show active" id="beans" role="tabpanel" aria-labelledby="beans-tab">
+                  <div class="row g-4">
+                    <!-- Карточка продукта с изображением-заглушкой -->
+                    <div class="col-lg-4 col-md-6">
+                      <div class="card h-100 shadow-sm">
+                        <!-- Заглушка изображения с Bootstrap flexbox -->
+                        <div class="card-img-top bg-primary d-flex align-items-center justify-content-center text-white" style="height: 200px;">
+                          <span class="fs-5 text-center">Ethiopian Yirgacheffe</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                          <h5 class="card-title text-primary">Ethiopian Yirgacheffe</h5>
+                          <p class="card-text">Light roast with floral notes and citrus undertones</p>
+                          <!-- Цена и селектор размера с Bootstrap flexbox -->
+                          <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-warning text-dark fs-6">$16.99</span>
+                            <select class="form-select form-select-sm" style="width: auto;">
+                              <option value="250g">250g</option>
+                              <option value="500g">500g</option>
+                              <option value="1kg">1kg</option>
+                            </select>
+                          </div>
+                          <!-- Кнопка добавления в корзину с Bootstrap margin auto -->
+                          <button class="btn btn-warning add-to-cart mt-auto">Add to Cart</button>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                      <div class="card h-100 shadow-sm">
+                        <div class="card-img-top bg-primary d-flex align-items-center justify-content-center text-white" style="height: 200px;">
+                          <span class="fs-5 text-center">Colombian Supremo</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                          <h5 class="card-title text-primary">Colombian Supremo</h5>
+                          <p class="card-text">Medium roast with caramel sweetness and nutty finish</p>
+                          <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-warning text-dark fs-6">$14.99</span>
+                            <select class="form-select form-select-sm" style="width: auto;">
+                              <option value="250g">250g</option>
+                              <option value="500g">500g</option>
+                              <option value="1kg">1kg</option>
+                            </select>
+                          </div>
+                          <button class="btn btn-warning add-to-cart mt-auto">Add to Cart</button>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                      <div class="card h-100 shadow-sm">
+                        <div class="card-img-top bg-primary d-flex align-items-center justify-content-center text-white" style="height: 200px;">
+                          <span class="fs-5 text-center">Italian Roast</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                          <h5 class="card-title text-primary">Italian Roast</h5>
+                          <p class="card-text">Dark roast with intense flavor and chocolate notes</p>
+                          <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-warning text-dark fs-6">$15.99</span>
+                            <select class="form-select form-select-sm" style="width: auto;">
+                              <option value="250g">250g</option>
+                              <option value="500g">500g</option>
+                              <option value="1kg">1kg</option>
+                            </select>
+                          </div>
+                          <button class="btn btn-warning add-to-cart mt-auto">Add to Cart</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="tab-pane fade" id="drinks" role="tabpanel" aria-labelledby="drinks-tab">
+                  <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                      <div class="card h-100 shadow-sm">
+                        <div class="card-img-top bg-primary d-flex align-items-center justify-content-center text-white" style="height: 200px;">
+                          <span class="fs-5 text-center">Espresso</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                          <h5 class="card-title text-primary">Espresso</h5>
+                          <p class="card-text">Rich and bold single shot</p>
+                          <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-warning text-dark fs-6">$2.99</span>
+                            <select class="form-select form-select-sm" style="width: auto;">
+                              <option value="single">Single</option>
+                              <option value="double">Double</option>
+                            </select>
+                          </div>
+                          <button class="btn btn-warning add-to-cart mt-auto">Add to Cart</button>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                      <div class="card h-100 shadow-sm">
+                        <div class="card-img-top bg-primary d-flex align-items-center justify-content-center text-white" style="height: 200px;">
+                          <span class="fs-5 text-center">Cappuccino</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                          <h5 class="card-title text-primary">Cappuccino</h5>
+                          <p class="card-text">Perfect balance of espresso and steamed milk</p>
+                          <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-warning text-dark fs-6">$3.99</span>
+                            <select class="form-select form-select-sm" style="width: auto;">
+                              <option value="small">Small</option>
+                              <option value="medium">Medium</option>
+                              <option value="large">Large</option>
+                            </select>
+                          </div>
+                          <button class="btn btn-warning add-to-cart mt-auto">Add to Cart</button>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                      <div class="card h-100 shadow-sm">
+                        <div class="card-img-top bg-primary d-flex align-items-center justify-content-center text-white" style="height: 200px;">
+                          <span class="fs-5 text-center">Latte</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                          <h5 class="card-title text-primary">Latte</h5>
+                          <p class="card-text">Smooth and creamy with a shot of espresso</p>
+                          <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-warning text-dark fs-6">$4.49</span>
+                            <select class="form-select form-select-sm" style="width: auto;">
+                              <option value="small">Small</option>
+                              <option value="medium">Medium</option>
+                              <option value="large">Large</option>
+                            </select>
+                          </div>
+                          <button class="btn btn-warning add-to-cart mt-auto">Add to Cart</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="tab-pane fade" id="cold" role="tabpanel" aria-labelledby="cold-tab">
+                  <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                      <div class="card h-100 shadow-sm">
+                        <div class="card-img-top bg-primary d-flex align-items-center justify-content-center text-white" style="height: 200px;">
+                          <span class="fs-5 text-center">Iced Coffee</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                          <h5 class="card-title text-primary">Iced Coffee</h5>
+                          <p class="card-text">Classic cold brew over ice</p>
+                          <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-warning text-dark fs-6">$3.49</span>
+                            <select class="form-select form-select-sm" style="width: auto;">
+                              <option value="small">Small</option>
+                              <option value="medium">Medium</option>
+                              <option value="large">Large</option>
+                            </select>
+                          </div>
+                          <button class="btn btn-warning add-to-cart mt-auto">Add to Cart</button>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                      <div class="card h-100 shadow-sm">
+                        <div class="card-img-top bg-primary d-flex align-items-center justify-content-center text-white" style="height: 200px;">
+                          <span class="fs-5 text-center">Frappuccino</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                          <h5 class="card-title text-primary">Frappuccino</h5>
+                          <p class="card-text">Blended coffee with whipped cream</p>
+                          <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-warning text-dark fs-6">$4.99</span>
+                            <select class="form-select form-select-sm" style="width: auto;">
+                              <option value="small">Small</option>
+                              <option value="medium">Medium</option>
+                              <option value="large">Large</option>
+                            </select>
+                          </div>
+                          <button class="btn btn-warning add-to-cart mt-auto">Add to Cart</button>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6">
+                      <div class="card h-100 shadow-sm">
+                        <div class="card-img-top bg-primary d-flex align-items-center justify-content-center text-white" style="height: 200px;">
+                          <span class="fs-5 text-center">Iced Latte</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                          <h5 class="card-title text-primary">Iced Latte</h5>
+                          <p class="card-text">Chilled espresso with cold milk</p>
+                          <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge bg-warning text-dark fs-6">$4.49</span>
+                            <select class="form-select form-select-sm" style="width: auto;">
+                              <option value="small">Small</option>
+                              <option value="medium">Medium</option>
+                              <option value="large">Large</option>
+                            </select>
+                          </div>
+                          <button class="btn btn-warning add-to-cart mt-auto">Add to Cart</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Боковая панель корзины -->
+            <div class="col-lg-3">
+              <!-- Sticky корзина с Bootstrap position-sticky -->
+              <div class="card shadow-sm position-sticky" style="top: 100px;">
+                <div class="card-body">
+                  <h5 class="card-title text-primary mb-4">Your Cart</h5>
+                  <!-- Контейнер для товаров в корзине с прокруткой -->
+                  <div id="cartItems" class="mb-4" style="max-height: 400px; overflow-y: auto;">
+                    <p class="text-muted text-center">Your cart is empty</p>
+                  </div>
+                  <!-- Итого и кнопка оформления заказа -->
+                  <div class="border-top pt-3">
+                    <div class="d-flex justify-content-between mb-3">
+                      <strong>Total:</strong>
+                      <span id="cartTotal" class="text-warning fw-bold">$0.00</span>
+                    </div>
+                    <button class="btn btn-warning w-100 checkout-btn">Proceed to Checkout</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Подвал сайта с Bootstrap стилизацией -->
+    <footer class="bg-primary text-white text-center py-4 mt-5">
+      <div class="container">
+        <p class="mb-0">&copy; 2024 Coffee Haven. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+  
+  <!-- Подключаем Bootstrap JavaScript для интерактивности -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Наш кастомный JavaScript -->
+  <script src="script.js"></script>
+</html>
